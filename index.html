@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lernocheck</title>
+<meta name="robots" content="noindex">
+<style>
+:root {
+  color-scheme: light;
+  --a: #ffc08a; --a2: #d98f5c; --b: #c94c70; --b2: #983252; --c: #9db8ae; --c2: #779389;
+  --strich: #54264a; --schatten: #3a1833; --glas: #f3e6ee; --licht: #ffdfc2;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0; min-height: 100%; background: #54264a; color: #fff;
+  font: 20px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { position: relative; min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 24px; padding: 48px 20px 0; overflow: hidden; }
+main::after { content: ""; position: absolute; inset: auto 0 0; height: 58px; background: #b57f62; border-top: 7px solid #d6a386; }
+.text { text-align: center; margin-block: auto; }
+h1 { font: 700 clamp(40px, 9vw, 68px)/1.1 Charter, "Bitstream Charter", "Sitka Heading", Cambria, Georgia, serif; margin: 0; }
+p { margin: 16px auto 0; max-width: 28em; text-wrap: balance; }
+svg { position: relative; z-index: 1; display: block; width: min(100%, 560px, 62vh); height: auto; margin-bottom: 24px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="text">
+    <h1>Lernocheck</h1>
+    <p>Hier entsteht eine Webseite für Nachhilfe in Mathe und Naturwissenschaften.</p>
+  </div>
+  <svg class="bild" viewBox="0 0 640 540" role="img" aria-label="Schreibtisch mit Büchern, Apfel, Topfpflanze, Stiften und Lampe, dahinter ein Blatt mit einer Parabel">
+      <defs>
+        <linearGradient id="licht" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--licht)" stop-opacity=".5"/><stop offset="1" stop-color="var(--licht)" stop-opacity=".06"/></linearGradient>
+      </defs>
+      <!-- Blatt an der Wand -->
+      <rect x="98" y="58" width="350" height="258" rx="6" fill="var(--schatten)"/>
+      <rect x="88" y="46" width="350" height="258" rx="6" fill="#fbf7ea"/>
+      <g stroke="#d6e2dd" stroke-width="1.500">
+        <path d="M118 46V304M148 46V304M178 46V304M208 46V304M238 46V304M268 46V304M298 46V304M328 46V304M358 46V304M388 46V304M418 46V304"/>
+        <path d="M88 74H438M88 104H438M88 134H438M88 164H438M88 194H438M88 224H438M88 254H438M88 284H438"/>
+      </g>
+      <g stroke="var(--strich)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M112 254H416M406 246L416 254L406 262"/><path d="M238 290V66M230 76L238 66L246 76"/>
+      </g>
+      <path d="M148 74Q238 434 328 74" fill="none" stroke="var(--b)" stroke-width="7" stroke-linecap="round"/>
+      <text x="340" y="126" font-family="Palatino Linotype, Palatino, Georgia, serif" font-style="italic" font-size="30" fill="var(--strich)">y = x²</text>
+      <rect x="228" y="36" width="70" height="20" fill="var(--a)" opacity=".9" transform="rotate(-3 263 46)"/>
+      <!-- Lichtkegel -->
+      <path d="M462 206L556 236L520 520H250Z" fill="url(#licht)"/>
+      <!-- Schatten auf dem Tisch -->
+      <g fill="#8f5f38" opacity=".55"><ellipse cx="132" cy="521" rx="124" ry="9"/><ellipse cx="319" cy="521" rx="56" ry="9"/><ellipse cx="440" cy="521" rx="50" ry="8"/><ellipse cx="560" cy="521" rx="64" ry="9"/></g>
+      <!-- Bücher -->
+      <rect x="30" y="478" width="212" height="42" rx="5" fill="var(--b)"/><path d="M30 508H242V515Q242 520 237 520H35Q30 520 30 515Z" fill="var(--b2)"/><rect x="58" y="478" width="10" height="42" fill="#fbf7ea"/><rect x="206" y="478" width="10" height="42" fill="#fbf7ea"/>
+      <rect x="48" y="444" width="180" height="34" rx="5" fill="#fbf7ea"/><path d="M48 468H228V473Q228 478 223 478H53Q48 478 48 473Z" fill="#dcd3b8"/><rect x="94" y="455" width="84" height="7" rx="3" fill="var(--strich)"/>
+      <rect x="40" y="406" width="172" height="38" rx="5" fill="var(--c)"/><path d="M40 433H212V439Q212 444 207 444H45Q40 444 40 439Z" fill="var(--c2)"/><rect x="66" y="406" width="8" height="38" fill="var(--a)"/>
+      <!-- Apfel -->
+      <path d="M126 350C108 336 84 348 86 374C88 396 106 410 126 405C146 410 164 396 166 374C168 348 144 336 126 350Z" fill="#d9543a"/>
+      <path d="M96 392C106 408 118 407 126 405C146 410 164 396 166 374C166 366 164 359 160 354C162 384 130 402 96 392Z" fill="#b23f29"/>
+      <path d="M126 352Q124 336 132 326" fill="none" stroke="#6d4526" stroke-width="5" stroke-linecap="round"/><path d="M131 338Q144 318 164 326Q154 344 131 338Z" fill="var(--c)"/>
+      <!-- Topfpflanze -->
+      <path d="M314 446C290 450 262 440 248 414C278 406 306 420 314 446Z" fill="#4f8a63"/><path d="M324 446C348 450 376 440 390 414C360 406 332 420 324 446Z" fill="#447a57"/>
+      <path d="M317 446C282 434 262 404 264 370C298 378 320 406 317 446Z" fill="#7db58b"/><path d="M321 446C320 406 342 378 376 370C378 404 356 434 321 446Z" fill="#5f9b71"/>
+      <path d="M319 446C292 412 294 366 320 334C346 366 346 412 319 446Z" fill="#93c79d"/><path d="M319 446C346 412 346 366 320 334Q328 392 319 446Z" fill="#6fa97f"/>
+      <g fill="none" stroke="#d5ecd6" stroke-width="2.5" stroke-linecap="round" opacity=".75"><path d="M313 432Q302 400 276 382"/><path d="M326 432Q338 400 364 382"/></g>
+      <path d="M284 456H354L345 513Q344 520 337 520H301Q294 520 293 513Z" fill="#e0936a"/><path d="M332 456H354L345 513Q344 520 337 520H322Q331 490 332 456Z" fill="#b96d49"/>
+      <rect x="276" y="440" width="86" height="19" rx="4" fill="#eda880"/><path d="M336 440H358Q362 440 362 444V455Q362 459 358 459H336Z" fill="#c97e58"/>
+      <!-- Becher mit Stiften -->
+      <g transform="rotate(-9 428 450)"><rect x="418" y="366" width="15" height="90" fill="var(--a)"/><path d="M418 366L425.500 344L433 366Z" fill="#f4dcb5"/><path d="M423 352L425.500 344L428 352Z" fill="#1d2b30"/></g>
+      <g transform="rotate(7 452 450)"><rect x="444" y="380" width="15" height="76" fill="var(--b)"/><path d="M444 380L451.500 358L459 380Z" fill="#f4dcb5"/><path d="M449 366L451.500 358L454 366Z" fill="#b23f29"/></g>
+      <path d="M404 436H476L470 514Q469 520 463 520H417Q411 520 410 514Z" fill="#fbf7ea"/><path d="M456 436H476L470 514Q469 520 463 520H448Q455 480 456 436Z" fill="#dcd3b8"/>
+      <!-- Lampe -->
+      <path d="M560 508L596 338L522 196" fill="none" stroke="var(--a)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="596" cy="338" r="12" fill="var(--a2)"/>
+      <path d="M508 520Q510 500 532 500H588Q610 500 612 520Z" fill="var(--a)"/><path d="M560 500H588Q610 500 612 520H566Q572 510 560 500Z" fill="var(--a2)"/>
+      <ellipse cx="509" cy="222" rx="24" ry="13" transform="rotate(18 509 222)" fill="#fff6d6"/>
+      <path d="M496 158Q520 146 542 172L560 238L458 206Z" fill="var(--a)"/><path d="M526 157Q536 163 542 172L560 238L530 229Q540 190 526 157Z" fill="var(--a2)"/>
+    </svg>
+</main>
+</body>
+</html>
