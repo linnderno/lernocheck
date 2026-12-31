@@ -3,35 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lernocheck</title>
-<meta name="robots" content="noindex">
-<style>
-:root {
-  color-scheme: light;
-  --a: #ffc08a; --a2: #d98f5c; --b: #c94c70; --b2: #983252; --c: #9db8ae; --c2: #779389;
-  --strich: #54264a; --schatten: #3a1833; --glas: #f3e6ee; --licht: #ffdfc2;
-}
-* { box-sizing: border-box; }
-html, body { height: 100%; }
-body {
-  margin: 0; min-height: 100%; background: #54264a; color: #fff;
-  font: 20px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-}
-main { position: relative; min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 24px; padding: 48px 20px 0; overflow: hidden; }
-main::after { content: ""; position: absolute; inset: auto 0 0; height: 58px; background: #b57f62; border-top: 7px solid #d6a386; }
-.text { text-align: center; margin-block: auto; }
-h1 { font: 700 clamp(40px, 9vw, 68px)/1.1 Charter, "Bitstream Charter", "Sitka Heading", Cambria, Georgia, serif; margin: 0; }
-p { margin: 16px auto 0; max-width: 28em; text-wrap: balance; }
-svg { position: relative; z-index: 1; display: block; width: min(100%, 560px, 62vh); height: auto; margin-bottom: 24px; }
-</style>
+<title>Lernocheck: Nachhilfe im Raum Aschaffenburg</title>
+<meta name="description" content="Lernocheck: Nachhilfe in Mathe und Naturwissenschaften für die 1. bis 10. Klasse, online oder vor Ort im Raum Aschaffenburg.">
+<link rel="canonical" href="https://lernocheck.de/">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <div class="text">
-    <h1>Lernocheck</h1>
-    <p>Hier entsteht eine Webseite für Nachhilfe in Mathe und Naturwissenschaften.</p>
+
+
+<header class="kopf dunkel">
+  <div class="innen">
+    <a class="marke" href="index.html">Lernocheck</a>
+    <nav aria-label="Hauptmenü">
+      <a href="#angebot">Angebot</a>
+      <a href="#ablauf">Ablauf</a>
+      <a href="#ueber-mich">Über mich</a>
+      <a href="#preise">Preise</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
   </div>
-  <svg class="bild" viewBox="0 0 640 540" role="img" aria-label="Schreibtisch mit Büchern, Apfel, Topfpflanze, Stiften und Lampe, dahinter ein Blatt mit einer Parabel">
+</header>
+
+<main>
+<section class="start dunkel">
+  <div class="innen">
+    <div class="text">
+      <h1>Nachhilfe in Mathe und Naturwissenschaften</h1>
+      <p>Für Kinder und Jugendliche von der 1. bis zur 10. Klasse. Online oder vor Ort im Raum Aschaffenburg.</p>
+      <div class="knoepfe">
+        <a class="knopf" href="#kontakt">Anfrage schreiben</a>
+        <a class="knopf leise" href="#preise">Preise ansehen</a>
+      </div>
+    </div>
+
+    <svg class="bild" viewBox="0 0 640 540" role="img" aria-label="Schreibtisch mit Büchern, Apfel, Topfpflanze, Stiften und Lampe, dahinter ein Blatt mit einer Parabel">
       <defs>
         <linearGradient id="licht" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--licht)" stop-opacity=".5"/><stop offset="1" stop-color="var(--licht)" stop-opacity=".06"/></linearGradient>
       </defs>
@@ -78,6 +83,159 @@ svg { position: relative; z-index: 1; display: block; width: min(100%, 560px, 62
       <ellipse cx="509" cy="222" rx="24" ry="13" transform="rotate(18 509 222)" fill="#fff6d6"/>
       <path d="M496 158Q520 146 542 172L560 238L458 206Z" fill="var(--a)"/><path d="M526 157Q536 163 542 172L560 238L530 229Q540 190 526 157Z" fill="var(--a2)"/>
     </svg>
+  </div>
+</section>
+
+<section class="band" id="angebot">
+  <div class="innen">
+    <h2>Wobei ich Ihrem Kind helfe</h2>
+    <div class="faecher">
+      <div>
+        <h3>Mathematik</h3>
+        <dl>
+          <dt>Klasse 1 bis 4</dt>
+          <dd>Grundrechenarten, Einmaleins, Sachaufgaben, Größen und Formen</dd>
+          <dt>Klasse 5 bis 10</dt>
+          <dd>Brüche und Prozente, Terme und Gleichungen, Funktionen, Geometrie, Wahrscheinlichkeit</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Naturwissenschaften</h3>
+        <dl>
+          <dt>Klasse 1 bis 4</dt>
+          <dd>Naturthemen aus dem Sachunterricht, zum Beispiel Wasser, Wetter, Körper und Strom</dd>
+          <dt>Klasse 5 bis 10</dt>
+          <dd>Physik und Biologie</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band butter">
+  <div class="innen orte">
+    <h2>Online oder vor Ort</h2>
+    <div>
+      <h3>Online</h3>
+      <p>Wir treffen uns per Videoanruf. Ihr Kind braucht dafür einen Computer oder ein Tablet mit Kamera und Internet.</p>
+    </div>
+    <div>
+      <h3>Vor Ort</h3>
+      <p>Wir treffen uns im Raum Aschaffenburg, zum Beispiel in einer Bibliothek. Nach Absprache komme ich auch zu Ihnen nach Hause.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ablauf">
+  <div class="innen">
+    <h2>So fangen wir an</h2>
+    <ol class="schritte">
+      <li><h3>Sie schreiben mir</h3><p>Füllen Sie das kurze Formular aus. Ein paar Stichworte genügen.</p></li>
+      <li><h3>Wir besprechen das Ziel</h3><p>Wo hakt es gerade, was steht in der Schule an, und wann passt es Ihnen?</p></li>
+      <li><h3>Wir legen los</h3><p>Ihr Kind bringt Heft, Buch und Fragen mit. Wir beginnen dort, wo es unsicher ist.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band trenner">
+  <div class="innen paar">
+    <div id="ueber-mich">
+      <h2>Über mich</h2>
+      <p>Hallo, ich bin Linn. Mathe, Physik und Biologie machen mir Spaß, weil man vieles wirklich verstehen kann, statt es nur auswendig zu lernen.</p>
+      <p>Ich erkläre in kleinen Schritten und nehme mir Zeit für jede Frage. Ihr Kind probiert viel selbst aus, bis es den Weg allein findet.</p>
+    </div>
+    <div id="preise">
+      <h2>Preise</h2>
+      <ul class="preise">
+        <li><span>Online, 45 Minuten</span> <strong>15 €</strong></li>
+        <li><span>Vor Ort, 45 Minuten, inklusive Anfahrt</span> <strong>20 €</strong></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band dunkel kontakt" id="kontakt">
+  <div class="innen">
+    <div>
+      <h2>Schreiben Sie mir</h2>
+      <p>Erzählen Sie kurz, wobei Ihr Kind Hilfe braucht. Aus Ihren Angaben entsteht eine fertige E-Mail, die Sie nur noch absenden.</p>
+      <p>Oder schreiben Sie direkt an<br><a class="adresse" href="mailto:kontakt@lernocheck.de">kontakt@lernocheck.de</a></p>
+      <h3>Das hilft mir für den Anfang</h3>
+      <ul>
+        <li>Schulart und aktuelles Thema</li>
+        <li>Nächste Klassenarbeit, falls eine ansteht</li>
+        <li>Tage und Uhrzeiten, die gut passen</li>
+      </ul>
+    </div>
+    <form id="anfrage">
+      <label for="f-name">Ihr Name<input id="f-name" name="name" autocomplete="name" required></label>
+      <div class="zwei">
+        <label for="f-klasse">Klasse<select id="f-klasse" name="klasse" required><option value="">Bitte wählen</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label>
+        <label for="f-fach">Fach<select id="f-fach" name="fach" required><option value="">Bitte wählen</option><option>Mathematik</option><option>Sachunterricht</option><option>Physik</option><option>Biologie</option><option>Mehrere Fächer</option></select></label>
+      </div>
+      <fieldset>
+        <legend>Wo soll die Nachhilfe stattfinden?</legend>
+        <label for="f-online"><input id="f-online" type="radio" name="ort" value="Online" checked>Online</label>
+        <label for="f-hause"><input id="f-hause" type="radio" name="ort" value="Vor Ort">Vor Ort</label>
+        <label for="f-egal"><input id="f-egal" type="radio" name="ort" value="Beides">Beides passt</label>
+      </fieldset>
+      <label for="f-text">Nachricht (freiwillig)<textarea id="f-text" name="nachricht" rows="4" maxlength="1000"></textarea></label>
+      <button class="knopf" type="submit">E-Mail vorbereiten</button>
+      <div id="fertig" tabindex="-1" hidden>
+        <h3>Ihre E-Mail ist vorbereitet</h3>
+        <p>Bitte senden Sie sie in Ihrem Mailprogramm ab. Hat sich keines geöffnet? Dann kopieren Sie den Text und schicken ihn an <strong>kontakt@lernocheck.de</strong>.</p>
+        <pre id="mailtext"></pre>
+        <div class="knoepfe">
+          <button class="knopf leise" type="button" id="k-text">Text kopieren</button>
+          <button class="knopf leise" type="button" id="k-adresse">Adresse kopieren</button>
+          <a class="knopf leise" id="mail" href="mailto:kontakt@lernocheck.de">Mailprogramm öffnen</a>
+        </div>
+        <p id="status" role="status"></p>
+      </div>
+    </form>
+  </div>
+</section>
 </main>
+
+<footer>
+  <div class="innen">
+    <span>Lernocheck</span>
+    <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+  </div>
+</footer>
+
+<script>
+{
+  // Es wird nichts an einen Dienst geschickt: Der Text entsteht nur im Browser.
+  const ADRESSE = "kontakt@lernocheck.de";
+  const $ = id => document.getElementById(id);
+  const form = $("anfrage"), fertig = $("fertig"), text = $("mailtext"), status = $("status");
+
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    const d = new FormData(form), nachricht = d.get("nachricht").trim();
+    const zeilen = ["Guten Tag,", "", "ich interessiere mich für Nachhilfe.", "",
+      "Klasse: " + d.get("klasse"), "Fach: " + d.get("fach"), "Ort: " + d.get("ort")];
+    if (nachricht) zeilen.push("", nachricht);
+    zeilen.push("", "Viele Grüße", d.get("name").trim());
+    text.textContent = zeilen.join("\n");
+    const betreff = "Nachhilfe " + d.get("fach") + ", Klasse " + d.get("klasse");
+    $("mail").href = "mailto:" + ADRESSE + "?subject=" + encodeURIComponent(betreff) + "&body=" + encodeURIComponent(text.textContent.replace(/\r?\n/g, "\r\n"));
+    status.textContent = "";
+    fertig.hidden = false;
+    fertig.focus();
+    $("mail").click();
+  });
+  // Nach einer Änderung ist der vorbereitete Text veraltet.
+  form.addEventListener("input", () => { fertig.hidden = true; });
+
+  const kopiere = async (inhalt, meldung) => {
+    try { await navigator.clipboard.writeText(inhalt); status.textContent = meldung; }
+    catch { status.textContent = "Kopieren hat nicht geklappt. Bitte markieren Sie den Text von Hand."; }
+  };
+  $("k-text").addEventListener("click", () => kopiere(text.textContent, "Der Text ist kopiert."));
+  $("k-adresse").addEventListener("click", () => kopiere(ADRESSE, "Die Adresse ist kopiert."));
+}
+</script>
 </body>
 </html>

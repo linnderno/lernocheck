@@ -1,0 +1,175 @@
+/* Nur Systemschriften: es werden keine Schriften von fremden Servern geladen. */
+:root {
+  color-scheme: light;
+  --petrol: #1c4a57;
+  --petrol-dunkel: #123540;
+  --gelb: #f2c14e;
+  --butter: #fcefc9;
+  --koralle: #b9472e;
+  --tinte: #1d2b30;
+  --grau: #52636a;
+  --linie: #d9dedf;
+  --titel: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+  margin: 0; background: #fff; color: var(--tinte); overflow-x: clip;
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+h1, h2, h3 { font-family: var(--titel); font-weight: 700; line-height: 1.12; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(34px, 4.6vw, 54px); }
+h2 { font-size: clamp(28px, 3.2vw, 40px); }
+h3 { font-size: 22px; }
+p { margin: 0; max-width: 62ch; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--koralle); outline-offset: 3px; }
+.dunkel :focus-visible { outline-color: #fff; }
+
+.band { padding: clamp(48px, 6vw, 88px) max(5vw, 20px); }
+.innen { max-width: 1160px; margin-inline: auto; }
+.dunkel { background: var(--petrol); color: #fff; }
+.butter { background: var(--butter); }
+
+
+/* Kopf */
+.kopf { padding: 14px max(5vw, 20px); }
+.kopf .innen { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; }
+.marke { font: 700 20px/1.3 var(--titel); text-decoration: none; padding-block: 8px; }
+nav { display: flex; flex-wrap: wrap; gap: 0 22px; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; font-size: 16px; }
+nav a:hover, footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* Einstieg mit Schreibtisch */
+.start { position: relative; margin-top: -1px; padding: 0 max(5vw, 20px); overflow: hidden; }
+.start::after { content: ""; position: absolute; inset: auto 0 0; height: 58px; background: #c58d5b; border-top: 7px solid #dfae7d; }
+.start .innen { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 40px; align-items: end; }
+.start .text { align-self: center; padding: 40px 0 104px; }
+.start .text p { font-size: 20px; margin-top: 20px; max-width: 34em; }
+.start svg { position: relative; z-index: 1; display: block; width: 100%; height: auto; margin-bottom: 24px; }
+.knoepfe { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.knopf {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 52px; padding: 10px 24px; border-radius: 10px; border: 2px solid var(--gelb);
+  background: var(--gelb); color: #2b2100; font-weight: 650; text-decoration: none;
+}
+.knopf:hover { background: #ffd366; border-color: #ffd366; }
+.knopf.leise { background: transparent; border-color: #fff; color: #fff; }
+.knopf.leise:hover { background: rgb(255 255 255 / .14); }
+.knopf svg { width: 22px; height: 22px; margin: 0; flex: none; }
+
+/* Angebot */
+.faecher { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(32px, 6vw, 88px); margin-top: 36px; }
+.faecher h3 { font-size: 27px; color: var(--petrol); padding-bottom: 14px; border-bottom: 3px solid var(--petrol); }
+.faecher dl { margin: 0; }
+.faecher dt { font-weight: 650; margin-top: 20px; }
+.faecher dd { margin: 4px 0 0; color: var(--grau); }
+
+/* Orte */
+.orte { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1fr) minmax(0, 1fr); gap: 32px clamp(28px, 4vw, 56px); }
+.orte p { margin-top: 10px; }
+
+/* Ablauf */
+.schritte { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.schritte li { position: relative; padding: 34px 32px 0 0; border-top: 3px solid var(--petrol); }
+.schritte li::before { content: ""; position: absolute; top: -12px; left: 0; width: 21px; height: 21px; border-radius: 50%; background: var(--gelb); border: 3px solid var(--petrol); }
+.schritte p { margin-top: 8px; color: var(--grau); }
+
+/* Über mich und Preise */
+.paar { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 48px clamp(32px, 6vw, 88px); }
+.trenner { border-top: 1px solid var(--linie); }
+.paar p { margin-top: 16px; }
+.preise { list-style: none; margin: 18px 0 0; padding: 0; }
+.preise li { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 20px; padding: 16px 0; border-bottom: 1px solid var(--linie); }
+.preise strong { flex: none; font: 700 24px/1.3 var(--titel); }
+
+/* Kontakt */
+.kontakt .innen { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px clamp(32px, 6vw, 88px); }
+.kontakt p { margin-top: 16px; }
+.kontakt ul { margin: 14px 0 0; padding-left: 1.2em; }
+.kontakt li { padding: 4px 0; }
+.kontakt li::marker { color: var(--gelb); }
+.nummer { font: 700 clamp(24px, 3vw, 32px)/1.3 var(--titel); }
+
+footer { margin-top: -1px; background: var(--petrol-dunkel); color: #fff; padding: 20px max(5vw, 20px); font-size: 16px; }
+footer .innen { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 28px; }
+
+/* Impressum und Datenschutz */
+.recht .innen { max-width: 760px; }
+.recht h2 { font-size: 24px; margin-top: 36px; }
+.recht p { margin-top: 12px; }
+
+@media (max-width: 820px) {
+  .start .innen, .paar, .kontakt .innen, .orte { grid-template-columns: minmax(0, 1fr); }
+  .start .text { padding: 28px 0 0; }
+  .start svg.bild { max-width: 520px; margin-inline: auto; }
+  .start .innen { gap: 20px; }
+}
+@media (max-width: 640px) {
+  .faecher { grid-template-columns: minmax(0, 1fr); }
+  nav { gap: 0 14px; }
+  nav a { font-size: 15px; }
+  h1 { font-size: min(34px, 9vw); }
+  .start .text p { font-size: 18px; }
+  .knopf { width: 100%; }
+  .schritte { grid-template-columns: minmax(0, 1fr); border-left: 3px solid var(--petrol); margin-left: 10px; }
+  .schritte li { border-top: 0; padding: 0 0 28px 28px; }
+  .schritte li:last-child { padding-bottom: 0; }
+  .schritte li::before { top: 2px; left: -12px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* ---------- Farbschema Beere: Beere, Pfirsich, Rosé ---------- */
+:root {
+  --petrol: #54264a; --petrol-dunkel: #3a1833; --gelb: #ffc297; --butter: #fbe3d8;
+  --tinte: #321a2d; --grau: #665061; --linie: #e8dbe2;
+  --titel: Charter, "Bitstream Charter", "Sitka Heading", Cambria, Georgia, serif;
+  --a: #ffc08a; --a2: #d98f5c; --b: #c94c70; --b2: #983252; --c: #9db8ae; --c2: #779389;
+  --strich: #54264a; --schatten: #3a1833; --glas: #f3e6ee; --licht: #ffdfc2;
+  --s1: #f6a5b7; --s2: #dc6a86; --s3: #fbcbd5;
+}
+.start::after { background: #b57f62; border-top-color: #d6a386; }
+.knopf { border-radius: 6px; }
+.knopf:not(.leise) { color: #3a1833; }
+.knopf:not(.leise):hover { background: #ffd3b3; border-color: #ffd3b3; }
+@media (min-width: 821px) {
+  .start .innen { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 64px; }
+  .start svg.bild { order: -1; }
+}
+
+/* Preise als eigene Fläche */
+#preise { background: var(--petrol); color: #fff; padding: 32px; border-radius: 6px; align-self: start; }
+#preise .preise li { border-color: rgb(255 255 255 / .25); }
+#preise .preise li:last-child { border: 0; padding-bottom: 0; }
+.paar { align-items: center; }
+
+.kontakt.dunkel { background: #ffd2b5; color: var(--tinte); }
+.kontakt.dunkel :focus-visible { outline-color: var(--petrol); }
+.kontakt .knopf:not(.leise) { background: var(--petrol); border-color: var(--petrol); color: #fff; }
+.kontakt .knopf:not(.leise):hover { background: var(--petrol-dunkel); }
+.kontakt .knopf.leise { border-color: var(--petrol); color: var(--petrol); }
+.kontakt .knopf.leise:hover { background: rgb(255 255 255 / .4); }
+.kontakt li::marker { color: var(--petrol); }
+
+/* Kontaktformular */
+.kontakt h3 { margin-top: 32px; }
+form { background: #fff; color: var(--tinte); border-radius: 6px; padding: clamp(20px, 3vw, 32px); display: grid; gap: 18px; }
+form label { display: grid; gap: 6px; font-weight: 600; font-size: 16px; }
+.zwei { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; align-items: end; }
+input, select, textarea { font: inherit; font-weight: 400; color: inherit; background: #fff; width: 100%; min-height: 48px; padding: 10px 12px; border: 1px solid #8d7486; border-radius: 6px; }
+textarea { resize: vertical; }
+fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 22px; }
+legend { font-weight: 600; font-size: 16px; padding: 0; }
+fieldset label { display: inline-flex; align-items: center; min-height: 44px; font-weight: 400; }
+input[type=radio] { width: 20px; min-height: 20px; height: 20px; margin: 0; accent-color: var(--petrol); }
+button { font: inherit; cursor: pointer; }
+.kontakt #status { margin: 0; font-weight: 600; }
+#status:empty { display: none; }
+.adresse { font-weight: 650; text-underline-offset: 4px; overflow-wrap: anywhere; }
+#fertig { border-top: 1px solid var(--linie); padding-top: 18px; outline: none; }
+#fertig h3 { margin: 0; }
+#fertig p { margin-top: 8px; }
+#fertig pre { font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; background: var(--butter); border-radius: 6px; padding: 14px 16px; margin: 14px 0 0; }
+#fertig .knoepfe { margin-top: 14px; gap: 10px; }
+#fertig .knopf { min-height: 46px; padding: 8px 16px; font-size: 16px; }
+@media (max-width: 480px) { .zwei { grid-template-columns: minmax(0, 1fr); } }
